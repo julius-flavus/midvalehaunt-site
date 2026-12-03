@@ -45,6 +45,12 @@
     "caption": "A specimen jar on the instrument tray",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "11",
+    "caption": "The lab, as seen on the season poster",
+    "w": 573,
+    "h": 720
    }
   ],
   "bts": [
@@ -65,6 +71,12 @@
     "caption": "3D render of a five-tube lab machine",
     "w": 720,
     "h": 358
+   },
+   {
+    "file": "12",
+    "caption": "Accepting WV Best Yard Haunt at Pale Horse Emporium",
+    "w": 720,
+    "h": 608
    }
   ],
   "notes": [
@@ -112,6 +124,12 @@
     "caption": "A rotting harvest tangled in the stalks",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "A scarecrow silhouetted in the fog",
+    "w": 720,
+    "h": 540
    }
   ],
   "bts": [
@@ -126,6 +144,12 @@
     "caption": "Corn shocks and crates being set in place",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "10",
+    "caption": "The season title card",
+    "w": 720,
+    "h": 267
    }
   ],
   "notes": [
@@ -185,6 +209,36 @@
     "caption": "A snowman with branch arms by the cottage",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "11",
+    "caption": "Krampus up close",
+    "w": 573,
+    "h": 720
+   },
+   {
+    "file": "12",
+    "caption": "Krampus tangled in Christmas lights",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "13",
+    "caption": "The toy shop door, wreathed in red",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "14",
+    "caption": "A doll left in the cage",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "15",
+    "caption": "Happy Halloween from the village",
+    "w": 720,
+    "h": 604
    }
   ],
   "bts": [
@@ -199,6 +253,42 @@
     "caption": "Hand sketch of the toy shop with measurements",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "16",
+    "caption": "Framing the cottage",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "17",
+    "caption": "The brick facade takes shape",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "18",
+    "caption": "Brick detail before aging",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "19",
+    "caption": "Hanging the lights",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "20",
+    "caption": "The great teardown: icicles and snow",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "21",
+    "caption": "The season title card",
+    "w": 720,
+    "h": 444
    }
   ],
   "notes": []
@@ -249,6 +339,24 @@
     "caption": "The mission bell tower",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "10",
+    "caption": "The mission tower in the fog",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "11",
+    "caption": "Fernando, the undead proprietor of the mercado",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "12",
+    "caption": "The yard lit up at night",
+    "w": 720,
+    "h": 540
    }
   ],
   "bts": [
@@ -263,6 +371,18 @@
     "caption": "A roadside shrine tucked against the mission wall",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "13",
+    "caption": "The wishing well, finished and ready",
+    "w": 407,
+    "h": 720
+   },
+   {
+    "file": "14",
+    "caption": "The season title card",
+    "w": 720,
+    "h": 267
    }
   ],
   "notes": [
@@ -346,6 +466,60 @@
    {
     "file": "03",
     "caption": "The marquee ticket booth, bulbs blazing",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "The Ferris wheel at night",
+    "w": 448,
+    "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "The striped tent and midway",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "10",
+    "caption": "Sideshow banners along the fence",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "11",
+    "caption": "The concession stand",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "12",
+    "caption": "The fortune teller's booth",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "13",
+    "caption": "A clown working the midway",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "14",
+    "caption": "Step right up",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "15",
+    "caption": "This ride: 50 tickets",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "16",
+    "caption": "Fresh popcorn",
     "w": 540,
     "h": 720
    }
@@ -434,6 +608,36 @@
     "caption": "A doll and a tarot card left behind",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "10",
+    "caption": "The voodoo man up close",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "11",
+    "caption": "Watching from the shack",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "12",
+    "caption": "A bone totem in the bayou",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "13",
+    "caption": "Shelves of curiosities",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "14",
+    "caption": "Skull staffs along the fence",
+    "w": 540,
+    "h": 720
    }
   ],
   "bts": [
@@ -442,6 +646,18 @@
     "caption": "Skull staffs along the picket fence",
     "w": 720,
     "h": 540
+   },
+   {
+    "file": "15",
+    "caption": "One of the six wall flats, before aging",
+    "w": 375,
+    "h": 720
+   },
+   {
+    "file": "16",
+    "caption": "Weathered boards for the shack",
+    "w": 540,
+    "h": 720
    }
   ],
   "notes": []
@@ -486,6 +702,42 @@
     "caption": "A harvest gone bad",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "A pumpkin sentinel",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "10",
+    "caption": "A pumpkin sentinel under blue light",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "file": "11",
+    "caption": "The pumpkin head looms over the fence",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "12",
+    "caption": "The hay wagon glowing red",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "13",
+    "caption": "The Midvale Farm sign",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "file": "14",
+    "caption": "A scarecrow in the red light",
+    "w": 540,
+    "h": 720
    }
   ],
   "bts": [
@@ -499,6 +751,18 @@
     "file": "08",
     "caption": "A jack-o'-lantern hung in the bushes by day",
     "w": 540,
+    "h": 720
+   },
+   {
+    "file": "15",
+    "caption": "A sentinel by daylight",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "16",
+    "caption": "The farm by day",
+    "w": 718,
     "h": 720
    }
   ],
@@ -540,6 +804,36 @@
     "caption": "Headstones climbing the side yard",
     "w": 540,
     "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "The hearse wagon",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "07",
+    "caption": "The hearse among the headstones",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "Fog rolling through the fence",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "An obelisk in the moonlight",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "10",
+    "caption": "A ghostly figure among the graves",
+    "w": 540,
+    "h": 720
    }
   ],
   "bts": [],
@@ -571,6 +865,18 @@
    {
     "file": "04",
     "caption": "A raven perched on an UNKNOWN grave",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "The cemetery gate",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "An UNKNOWN grave",
     "w": 540,
     "h": 720
    }
