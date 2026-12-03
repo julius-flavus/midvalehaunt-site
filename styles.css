@@ -148,6 +148,7 @@ main > section { margin-top: 6rem; }
   color: var(--bone);
 }
 .year .badge { margin: .5rem 0 0; font-style: italic; color: var(--pumpkin); font-size: 1rem; }
+.year .credit { margin: .4rem 0 0; font-size: .8rem; color: var(--ash); font-style: italic; }
 .award-year { border-top-color: var(--pumpkin); }
 .award-year .yr { color: var(--pumpkin); -webkit-text-stroke: 0; }
 
