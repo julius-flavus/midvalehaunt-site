@@ -375,3 +375,29 @@ footer a { color: var(--ash); }
 .cycle li { position: relative; padding: 0 0 1.1rem 1.4rem; max-width: 62ch; }
 .cycle li::before { content: ""; position: absolute; left: -7px; top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--pumpkin); }
 .cycle b { display: block; color: var(--pumpkin); }
+
+.seen { margin: .4rem 0 0; color: var(--ash); font-size: .95rem; }
+.countdown { margin-top: 1.5rem; border-left: 4px solid var(--pumpkin); padding: .4rem 0 .4rem 1.1rem; }
+.cd-label { margin: 0; color: var(--ash); }
+.cd-num { margin: 0; font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 8vw, 4rem); line-height: 1.05; color: var(--pumpkin); }
+.wishlist { margin-top: .5rem; }
+.haunter-link { margin-top: 2rem; font-style: italic; color: var(--ash); }
+
+/* ---------- build notes ---------- */
+.note-intro h1, .note h1 { font-family: var(--display); font-weight: 900; font-size: clamp(2.6rem, 7vw, 4rem); line-height: 1; color: var(--pumpkin); margin: 2rem 0 1rem; }
+.notes { display: grid; grid-template-columns: repeat(auto-fill, minmax(18rem, 1fr)); gap: 1.25rem; margin-top: 2rem; }
+.note-card { display: block; border: 1px solid rgba(255, 122, 26, .35); color: var(--bone); text-decoration: none; padding: 0 0 1rem; }
+.note-card:hover { border-color: var(--pumpkin); }
+.note-card img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; display: block; }
+.note-card h2 { font-size: 1.6rem; margin: .2rem 1rem .4rem; }
+.note-card p { margin: 0 1rem; color: var(--ash); }
+.note-date { margin: .8rem 1rem 0; font-style: italic; color: var(--pumpkin); font-size: .95rem; display: block; }
+.note .note-date { margin: 2rem 0 0; }
+.note .note-hero { width: 100%; max-height: 420px; object-fit: cover; margin: 0 0 1.5rem; border: 1px solid rgba(255, 122, 26, .25); }
+.note h2 { font-size: 1.9rem; margin: 2.2rem 0 .6rem; }
+.note img { max-width: 100%; height: auto; }
+.note-back { margin-top: 3rem; }
+
+.hero.lost { grid-template-columns: 1fr; }
+.lost-h { font-family: var(--display); font-weight: 900; font-size: clamp(4rem, 15vw, 9rem); line-height: .85; margin: 0 0 1.5rem; color: var(--bone); text-shadow: 0 0 60px rgba(255, 122, 26, .35); }
+.lost .tagline { max-width: 34ch; }

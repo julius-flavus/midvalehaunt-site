@@ -15,3 +15,11 @@ The public website for Midvale Haunt. Plain HTML/CSS with no build step.
 
 Hosted free on GitHub Pages at midvalehaunt.com. Every push to `main` goes live in a minute or two.
 legal.midvalehaunt.com (text program terms) is a separate site on Netlify.
+
+## Quick edits
+
+- **Opening night countdown:** in `index.html`, change `data-open="2027-09-18"` on the countdown (and the label text next to it). It hides itself once opening night arrives.
+- **Text SCARE banner:** shows automatically Sept 1 - Nov 3 (`season.js`).
+- **Amazon wish list:** in `index.html`, put the link in place of `AMAZON_WISHLIST_URL` and delete `hidden` from that paragraph.
+- **Build notes:** add `haunters/notes/some-name.md` (see the top of `tools/build_haunters.py` for the format), then run `python3 tools/build_haunters.py`.
+- **Visitor stats:** GoatCounter, at https://midvalehaunt.goatcounter.com once the account exists.

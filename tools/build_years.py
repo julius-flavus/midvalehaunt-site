@@ -113,6 +113,7 @@ def page(year):
 </footer>
 
 <script src="../lightbox.js" defer></script>
+<script data-goatcounter="https://midvalehaunt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
 '''

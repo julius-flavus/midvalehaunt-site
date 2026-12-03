@@ -36,6 +36,7 @@
     <a class="button ghost" href="#support">Support the haunt</a>
   </div>
   <p class="award">WV Best Yard Haunt, 2026 Tri-State Haunt Awards</p>
+  <p class="seen">As seen on WSAZ NewsChannel 3, WOWK 13 and in The Herald-Dispatch</p>
   </div>
   <div class="reel" aria-label="Photos from past seasons" role="img">
     <figure class="slide is-on"><img src="img/2024.jpg" alt="" decoding="async"><figcaption><span>2024</span> Krampus</figcaption></figure>
@@ -57,6 +58,11 @@
   <section class="next wrap" aria-labelledby="next-h">
     <h2 id="next-h">Halloween 2027</h2>
     <p>Every year the yard is torn down and built back as something new. The 2027 theme is still under wraps. We announce it, along with show dates and hours, on Facebook first.</p>
+    <!-- OPENING NIGHT: change data-open to the new date (YYYY-MM-DD). The countdown hides itself once that night arrives. -->
+    <div class="countdown" id="countdown" data-open="2027-09-18" hidden>
+      <p class="cd-label">Opening night, Saturday, September 18 (tentative)</p>
+      <p class="cd-num"><span id="cd-days">0</span> days</p>
+    </div>
   </section>
 
   <section class="scare wrap" id="scare" aria-labelledby="scare-h" hidden>
@@ -77,6 +83,8 @@
       <li><b>Opening night to Halloween</b>The lights come on. About 20 gallons of fog later, we tear it all down and start again.</li>
     </ol>
   </section>
+
+  <p class="wrap haunter-link">Building your own yard haunt? <a href="haunters/">Read our build notes for fellow haunters</a>.</p>
 
   <section class="past" aria-labelledby="past-h">
     <div class="wrap">
@@ -175,13 +183,15 @@
       <dt>How do I see it?</dt>
       <dd>It's a drive-by and walk-by display. Roll past slowly with your windows down, or park and walk along the road. There's no sidewalk, so please keep an eye out for cars.</dd>
       <dt>Where is it?</dt>
-      <dd>In the Gallagher Village neighborhood of Huntington, West Virginia. The address is posted with each season's dates. While you're here, drive around the neighborhood: lots of our neighbors go all out too.</dd>
+      <dd>In the Gallagher Village neighborhood of Huntington, West Virginia. The address is posted with each season's dates. While you're here, drive around the neighborhood: lots of our neighbors go all out too. For a list of yard haunts and haunted attractions all over the area, follow <a href="https://www.facebook.com/profile.php?id=100073130186724">Spooky Tri-State</a>.</dd>
       <dt>When is it open?</dt>
       <dd>The display usually opens in mid to late September and runs through Halloween. It turns on at dusk and runs until about 9 p.m. Sunday through Thursday and 10 p.m. on Fridays and Saturdays. Exact dates go up on Facebook once the build is finished.</dd>
       <dt>Can I take pictures?</dt>
       <dd>Please do. Get out of your car and take all the photos you like, and tag #MidvaleHaunt. This is a private home, so please stay out of the yard and landscaping.</dd>
       <dt>Can I set off the scares?</dt>
       <dd>During the season, yes. Text <strong>SCARE</strong> to <a class="phone" href="sms:+13045015974?&body=SCARE">(304)&nbsp;501&#8209;5974</a> from the street and an effect in the yard goes off right then. <span class="fine">Message and data rates may apply. Reply STOP to opt out. <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></span></dd>
+      <dt>Is it OK for kids?</dt>
+      <dd>Yes. We keep the gore to a minimum, and families visit every year. It is a Halloween display, though, so some younger kids may find parts of it scary. You know your kids best.</dd>
       <dt>Do you do trick-or-treat?</dt>
       <dd>Yes. We hand out candy on Huntington's trick-or-treat night, weather permitting.</dd>
     </dl>
@@ -197,6 +207,8 @@
         <a class="button ghost" href="https://paypal.me/josh8587">PayPal</a>
         <a class="button ghost" href="https://cash.app/$josh8587">Cash App</a>
       </div>
+      <!-- WISH LIST: paste the Amazon list link into href and delete the word "hidden" -->
+      <p class="wishlist" hidden>Rather give supplies? Every year we go through the same fog fluid, paint, foam and hardware. <a href="AMAZON_WISHLIST_URL">See our Amazon wish list</a>.</p>
       <p class="fine">Tips go directly to the haunt. Midvale Haunt is not a charity, so tips are not tax-deductible.</p>
     </div>
   </section>
@@ -220,10 +232,11 @@
 <footer>
   <img class="footer-logo" src="img/logo.svg" alt="" width="1167" height="964">
   <p>Midvale Haunt is run by Joshua Daniels and Rodney Sanders in Huntington, WV.</p>
-  <p><a href="https://www.facebook.com/people/Midvale-Haunt/100064402195337/">Facebook</a> &nbsp;&nbsp; <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
+  <p><a href="https://www.facebook.com/people/Midvale-Haunt/100064402195337/">Facebook</a> &nbsp;&nbsp; <a href="haunters/">For fellow haunters</a> &nbsp;&nbsp; <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
 </footer>
 
 <script src="reel.js" defer></script>
 <script src="season.js" defer></script>
+<script data-goatcounter="https://midvalehaunt.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
