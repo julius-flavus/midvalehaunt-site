@@ -437,7 +437,12 @@
    "Featured on WSAZ Studio 3",
    "Radio drama voiced by Mike Kirtner, Jason Toy, John and Cecilia Bowen, Cris McDavid and Nick Russo",
    "Thanks to Austin Sanders for helping raise the saucer"
-  ]
+  ],
+  "audio": {
+   "file": "../audio/2022-radio.mp3",
+   "title": "Listen to the broadcast",
+   "caption": "The \"breaking news\" report visitors tuned in to on 92.5 FM as they drove past. Voices and sound effects only; the 1960s songs from the original mix are left out."
+  }
  },
  "2021": {
   "theme": "The Midway on Midvale",

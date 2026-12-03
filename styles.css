@@ -401,3 +401,9 @@ footer a { color: var(--ash); }
 .hero.lost { grid-template-columns: 1fr; }
 .lost-h { font-family: var(--display); font-weight: 900; font-size: clamp(4rem, 15vw, 9rem); line-height: .85; margin: 0 0 1.5rem; color: var(--bone); text-shadow: 0 0 60px rgba(255, 122, 26, .35); }
 .lost .tagline { max-width: 34ch; }
+
+/* Season page audio player */
+.listen { margin-top: 2rem; padding: 1.25rem 1.25rem 1.5rem; border-left: 3px solid var(--pumpkin); background: var(--soot); }
+.listen h2 { margin-top: 0; }
+.listen p { color: var(--ash); }
+.listen audio { width: 100%; margin-top: .5rem; color-scheme: dark; }
