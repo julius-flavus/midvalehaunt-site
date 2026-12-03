@@ -102,6 +102,14 @@ h1 {
   color: var(--bone);
   text-shadow: 0 0 60px rgba(255, 122, 26, .35);
 }
+h1.logo { line-height: 0; text-shadow: none; }
+h1.logo img {
+  display: block;
+  width: min(560px, 82vw);
+  height: auto;
+  filter: drop-shadow(0 0 40px rgba(255, 122, 26, .3));
+}
+.footer-logo { width: 110px; height: auto; margin: 0 auto 1rem; display: block; opacity: .85; }
 .tagline { font-size: var(--s-1); line-height: 1.35; max-width: 22ch; margin-bottom: 2rem; }
 .award { color: var(--pumpkin); font-style: italic; margin: 0; }
 
