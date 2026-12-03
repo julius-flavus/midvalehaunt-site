@@ -1,0 +1,586 @@
+{
+ "2026": {
+  "theme": "Frankenstein",
+  "about": "A crumbling castle laboratory took over the yard. Lightning arced across the walls, the machines hummed and glowed, and on the slab in the middle, the creature waited for the right jolt to sit up. The judges at the Tri-State Haunt Awards named it the best yard haunt in West Virginia.",
+  "award": true,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The monster strapped to his slab as the lab crackles overhead",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "The doctor at work, mid-experiment",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "Live arcs jumping between the lab machines",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "The slab under red light, chains and all",
+    "w": 512,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "One of the lab's working electrical props",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "The doctor's notes, slides and specimens",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "07",
+    "caption": "A specimen jar on the instrument tray",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "08",
+    "caption": "First sketch of the arm mechanism that makes the monster sit up",
+    "w": 707,
+    "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "3D model of the castle lab framing",
+    "w": 720,
+    "h": 338
+   },
+   {
+    "file": "10",
+    "caption": "3D render of a five-tube lab machine",
+    "w": 720,
+    "h": 358
+   }
+  ]
+ },
+ "2025": {
+  "theme": "Midvale Farm",
+  "about": "We went back to the farm, darker this time. A vine-choked farmhouse leaked smoke from its chimney, the corn grew taller than the visitors, and a scarecrow made of twigs and burlap stood guard over all of it.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The towering scarecrow keeps watch over the corn",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "Smoke pours from the farmhouse chimney",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "The vine-choked farmhouse after dark",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "A scarecrow rises out of the fog",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "The outhouse, crescent moon and all",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "A rotting harvest tangled in the stalks",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "07",
+    "caption": "The farmhouse facade by daylight",
+    "w": 573,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "Corn shocks and crates being set in place",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2024": {
+  "theme": "Krampus",
+  "about": "Christmas came early, and it was not jolly. A snowed-in German village with a toy shop, a tree lot and Father Christmas himself, while Krampus watched from the rooftop and the naughty children rattled their cage.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "Krampus on the rooftop, wrapped in fog",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "The snowed-in cottage after dark",
+    "w": 556,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "A wide-eyed victim tangled in Christmas lights",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "Father Christmas at the tree lot",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "Die Spielzeugkiste, the toy shop",
+    "w": 464,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "A child screaming behind a frosted window",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "07",
+    "caption": "Children chained in Krampus's cage",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "A snowman with branch arms by the cottage",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "09",
+    "caption": "3D model of the cottage frame",
+    "w": 720,
+    "h": 317
+   },
+   {
+    "file": "10",
+    "caption": "Hand sketch of the toy shop with measurements",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2023": {
+  "theme": "Latin American Legends",
+  "about": "A ruined mission bell tower rose over the yard for a season of stories from Latin American folklore. La Llorona waited in the archway, La Lechuza perched behind her fence, and the mercado stayed open after dark.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "La Llorona waits in the mission archway beneath the bells",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "The mission and La Lechuza's fence glowing through the fog",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "La Lechuza, the witch who becomes an owl",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "La Llorona up close",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "An ofrenda cart piled with marigolds and roses",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "The mercado, open for business",
+    "w": 720,
+    "h": 448
+   },
+   {
+    "file": "07",
+    "caption": "The mission bell tower",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "08",
+    "caption": "La Lechuza by daylight, feathers and all",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "09",
+    "caption": "A roadside shrine tucked against the mission wall",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2022": {
+  "theme": "Alien Invasion at Midvale",
+  "about": "Something fell out of the sky and took a traffic signal and a utility pole down with it. The crashed saucer sat smoking in the front yard behind the barricades, and its crew was not friendly.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "A grey alien stands guard at the crash site",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "The saucer after dark, lights glowing",
+    "w": 440,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "\"Bob\" behind the DO NOT CROSS barricade",
+    "w": 471,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "The saucer took out a traffic signal on the way down",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "A snapped utility pole in the wreckage",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "The full crash site by daylight",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "07",
+    "caption": "Hand-drawn DMX and power plan for the saucer's lights, lasers and fog",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2021": {
+  "theme": "The Midway on Midvale",
+  "about": "A full carnival midway, with a motorized Ferris wheel, a marquee ticket booth and a cast of hand-sewn clowns. Everything looked like fun until you looked a little closer.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The midway lit up across the front yard",
+    "w": 720,
+    "h": 480,
+    "credit": "Photo: The Herald-Dispatch"
+   },
+   {
+    "file": "02",
+    "caption": "The Ferris wheel and ticket booth at dusk",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "The marquee ticket booth, bulbs blazing",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "04",
+    "caption": "Wiring the motorized Ferris wheel",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "Sewing the hand-painted clown faces",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "A finished clown, ready for the midway",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "07",
+    "caption": "A corpse prop, glazed and drying",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2020": {
+  "theme": "Midvale Swamp",
+  "about": "The yard turned into a bayou. Spanish moss hung over everything, candles flickered in a ramshackle shack, and the voodoo man watched from the reeds.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The voodoo man watching from his shack in the reeds",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "A lantern glowing through the Spanish moss",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "A bone totem guarding the swamp",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "A skull crowned with roses",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "05",
+    "caption": "Jars of who-knows-what on the shack shelves",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "A skull draped in moss",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "07",
+    "caption": "Candles burning in the shack window",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "A doll and a tarot card left behind",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "09",
+    "caption": "Skull staffs along the picket fence",
+    "w": 720,
+    "h": 540
+   }
+  ]
+ },
+ "2019": {
+  "theme": "Midvale Farm",
+  "about": "Our first trip to the farm. Hay wagons heaped with pumpkins, crows in every corner, and scarecrows with jack-o'-lantern heads that never blinked.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The pumpkin-headed scarecrow",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "The scarecrow looming over the fence",
+    "w": 720,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "The hay wagon piled with pumpkins",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "04",
+    "caption": "Pumpkins and burlap sacks on the farm",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "05",
+    "caption": "A crow nesting in a broken pumpkin",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "A harvest gone bad",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "07",
+    "caption": "A crow tucked into a hollowed pumpkin",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "08",
+    "caption": "A jack-o'-lantern hung in the bushes by day",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2018": {
+  "theme": "Stormy Midvale Cemetery",
+  "about": "The cemetery came back with a storm rolling through it. Fog, flashing light, a hearse wagon and more headstones climbing up the side yard.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The hearse wagon draped in blue",
+    "w": 720,
+    "h": 465
+   },
+   {
+    "file": "02",
+    "caption": "The cemetery gate on a stormy night",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "03",
+    "caption": "A Celtic cross behind the iron fence",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "04",
+    "caption": "Fog drifting past a headstone",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "05",
+    "caption": "Headstones climbing the side yard",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": []
+ },
+ "2017": {
+  "theme": "Midvale Cemetery",
+  "about": "We built the iron gate and archway that welcomed everyone to the Midvale Cemetery, carved the headstones by hand, and filled the yard with fog and ghosts.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "Through the Midvale Cemetery gate",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "02",
+    "caption": "A ghost glowing behind the gate",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "03",
+    "caption": "Fog rolling over the cemetery",
+    "w": 720,
+    "h": 540
+   },
+   {
+    "file": "04",
+    "caption": "A raven perched on an UNKNOWN grave",
+    "w": 540,
+    "h": 720
+   }
+  ],
+  "bts": [
+   {
+    "file": "05",
+    "caption": "Framing the gate columns",
+    "w": 325,
+    "h": 720
+   },
+   {
+    "file": "06",
+    "caption": "Building the obelisk base",
+    "w": 540,
+    "h": 720
+   },
+   {
+    "file": "07",
+    "caption": "Routing lettering into a foam headstone",
+    "w": 540,
+    "h": 720
+   }
+  ]
+ },
+ "2016": {
+  "theme": "Midvale Coven",
+  "about": "Where it all started. Three witches gathered around a glowing cauldron in the front yard, and we were hooked.",
+  "award": false,
+  "show": [
+   {
+    "file": "01",
+    "caption": "The coven gathered around the cauldron",
+    "w": 720,
+    "h": 540
+   }
+  ],
+  "bts": []
+ }
+}
