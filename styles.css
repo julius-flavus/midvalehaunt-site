@@ -207,6 +207,8 @@ main > section { margin-top: 6rem; }
   text-decoration: none;
 }
 .sponsors a span { display: block; font-family: var(--body); font-weight: 400; font-size: .9rem; color: var(--ash); margin-top: .2rem; }
+.sponsors a.has-logo { padding: 1.1rem 1.4rem .9rem; text-align: center; }
+.sponsors a.has-logo img { display: block; width: 200px; height: auto; margin: 0 auto .6rem; }
 .sponsors a:hover { border-color: var(--pumpkin); color: var(--pumpkin); }
 .textlink { font-size: var(--s-1); font-weight: 600; }
 
