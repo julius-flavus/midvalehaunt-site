@@ -156,8 +156,13 @@ main > section { margin-top: 6rem; }
   position: absolute; inset: 0;
   width: 100%; height: 100%;
   object-fit: cover;
+  z-index: -2;
+}
+.year:has(.shot)::after {
+  content: "";
+  position: absolute; inset: 0;
   z-index: -1;
-  filter: saturate(.85) brightness(.55);
+  background: linear-gradient(to top, rgba(11, 9, 7, .92) 0%, rgba(11, 9, 7, .35) 45%, transparent 70%);
 }
 .year:has(.shot) { isolation: isolate; min-height: 16rem; }
 .year:has(.shot) .yr { color: var(--bone); -webkit-text-stroke: 0; }
