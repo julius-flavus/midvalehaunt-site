@@ -1,7 +1,7 @@
 {
  "2026": {
   "theme": "Frankenstein",
-  "about": "A crumbling castle laboratory took over the yard. Lightning arced across the walls, the machines hummed and glowed, and on the slab in the middle, the creature waited for the right jolt to sit up. The judges at the Tri-State Haunt Awards named it the best yard haunt in West Virginia.",
+  "about": "\"The Experiment.\" A crumbling castle laboratory took over the yard, with live lightning arcing across the walls and the creature waiting on his slab. For the first time, visitors ran the show themselves: push a button at the bottom of the hill, or text SCARE from the car, and the lab came to life. The judges at the Tri-State Haunt Awards named it the best yard haunt in West Virginia.",
   "award": true,
   "show": [
    {
@@ -66,11 +66,15 @@
     "w": 720,
     "h": 358
    }
+  ],
+  "notes": [
+   "Best Yard Haunt in West Virginia, Tri-State Haunt Awards (hosted by Spooky Tri-State)",
+   "Featured on WSAZ NewsChannel 3"
   ]
  },
  "2025": {
   "theme": "Midvale Farm",
-  "about": "We went back to the farm, darker this time. A vine-choked farmhouse leaked smoke from its chimney, the corn grew taller than the visitors, and a scarecrow made of twigs and burlap stood guard over all of it.",
+  "about": "\"The Reaping of Midvale Farm.\" We went back to the farm, darker this time. The crows took over, the vines swallowed the farmhouse, and the scarecrows were left to rot in the corn. Smoke curled from the chimney, and if you looked closely among the vines you might have spotted some suspiciously modern lighting cable.",
   "award": false,
   "show": [
    {
@@ -123,11 +127,15 @@
     "w": 540,
     "h": 720
    }
+  ],
+  "notes": [
+   "Named a WSAZ \"Hometown Hero\" by Jim Tracey, with thanks to FoodFair",
+   "A visit from the Woodlands Retirement Community"
   ]
  },
  "2024": {
   "theme": "Krampus",
-  "about": "Christmas came early, and it was not jolly. A snowed-in German village with a toy shop, a tree lot and Father Christmas himself, while Krampus watched from the rooftop and the naughty children rattled their cage.",
+  "about": "Christmas came early, and it was not jolly. The residents of Midvale Drive unwittingly unleashed Krampus, the Christmas Devil, and the yard became a quaint Bavarian village: a toy shop, a tree lot, Father Christmas himself, and a cage full of naughty children. We called it our most ambitious display yet.",
   "award": false,
   "show": [
    {
@@ -192,11 +200,12 @@
     "w": 540,
     "h": 720
    }
-  ]
+  ],
+  "notes": []
  },
  "2023": {
   "theme": "Latin American Legends",
-  "about": "A ruined mission bell tower rose over the yard for a season of stories from Latin American folklore. La Llorona waited in the archway, La Lechuza perched behind her fence, and the mercado stayed open after dark.",
+  "about": "\"Leyendas Urbanas.\" La Llorona, the weeping woman, haunted the grounds of the Misión San Miguel de Espada, La Lechuza waited behind her fence, and El Chupacabra lurked nearby. Visitors could stop by the Mercado on Midvale, where the undead proprietor, Fernando, told the stories of his community. A lot of research went into getting these legends right.",
   "award": false,
   "show": [
    {
@@ -255,11 +264,14 @@
     "w": 540,
     "h": 720
    }
+  ],
+  "notes": [
+   "Featured on WSAZ"
   ]
  },
  "2022": {
   "theme": "Alien Invasion at Midvale",
-  "about": "Something fell out of the sky and took a traffic signal and a utility pole down with it. The crashed saucer sat smoking in the front yard behind the barricades, and its crew was not friendly.",
+  "about": "Our take on a 1960s alien invasion. A 16-foot flying saucer crashed into the street and yard, taking a traffic signal and a utility pole with it. The saucer lit up and spat fog, and visitors could tune in to 92.5 FM to hear live \"news reports\" of the invasion, voiced by friends of the haunt. It started as a CAD drawing in February and was the hardest thing we have ever built. Somewhere between 1,500 and 2,000 people came out to see it, and one TikTok of the crash site passed 200,000 views.",
   "award": false,
   "show": [
    {
@@ -306,11 +318,16 @@
     "w": 540,
     "h": 720
    }
+  ],
+  "notes": [
+   "Featured on WSAZ Studio 3",
+   "Radio drama voiced by Mike Kirtner, Jason Toy, John and Cecilia Bowen, Cris McDavid and Nick Russo",
+   "Thanks to Austin Sanders for helping raise the saucer"
   ]
  },
  "2021": {
   "theme": "The Midway on Midvale",
-  "about": "A full carnival midway, with a motorized Ferris wheel, a marquee ticket booth and a cast of hand-sewn clowns. Everything looked like fun until you looked a little closer.",
+  "about": "The carnival came to town: a motorized Ferris wheel, a marquee ticket booth, popcorn and a cast of hand-sewn clowns. On trick-or-treat night we handed out popcorn, cotton candy and snow cones, thanks to A to Z Rental.",
   "award": false,
   "show": [
    {
@@ -358,11 +375,16 @@
     "w": 540,
     "h": 720
    }
+  ],
+  "notes": [
+   "Covered by the Herald-Dispatch and WOWK TV (Natalie Wadas)",
+   "The Huntington Museum of Art photography class chose us for their class outing",
+   "Treats provided by A to Z Rental"
   ]
  },
  "2020": {
   "theme": "Midvale Swamp",
-  "about": "The yard turned into a bayou. Spanish moss hung over everything, candles flickered in a ramshackle shack, and the voodoo man watched from the reeds.",
+  "about": "The yard turned into a bayou. We built six weathered wall flats for the shack facade, hung Spanish moss over everything and ran fog on the weekends, while the voodoo man watched from the reeds. Visitors could tune in to 88.7 FM to hear the swamp from their cars.",
   "award": false,
   "show": [
    {
@@ -421,11 +443,12 @@
     "w": 720,
     "h": 540
    }
-  ]
+  ],
+  "notes": []
  },
  "2019": {
   "theme": "Midvale Farm",
-  "about": "Our first trip to the farm. Hay wagons heaped with pumpkins, crows in every corner, and scarecrows with jack-o'-lantern heads that never blinked.",
+  "about": "Our first trip to the farm: rotting pumpkins guarded by pumpkin sentinels, hay wagons, crows in every corner and scarecrows with jack-o'-lantern heads that never blinked.",
   "award": false,
   "show": [
    {
@@ -478,11 +501,14 @@
     "w": 540,
     "h": 720
    }
+  ],
+  "notes": [
+   "Featured in the Herald-Dispatch: \"Huntington home transformed for Halloween\""
   ]
  },
  "2018": {
   "theme": "Stormy Midvale Cemetery",
-  "about": "The cemetery came back with a storm rolling through it. Fog, flashing light, a hearse wagon and more headstones climbing up the side yard.",
+  "about": "The cemetery came back with a storm rolling through it, plus a new addition: the hearse wagon. Fog, flashing light and more headstones climbing the side yard.",
   "award": false,
   "show": [
    {
@@ -516,11 +542,12 @@
     "h": 720
    }
   ],
-  "bts": []
+  "bts": [],
+  "notes": []
  },
  "2017": {
   "theme": "Midvale Cemetery",
-  "about": "We built the iron gate and archway that welcomed everyone to the Midvale Cemetery, carved the headstones by hand, and filled the yard with fog and ghosts.",
+  "about": "Our first cemetery. We built the iron gate and archway that welcomed everyone to the Midvale Cemetery, carved the headstones by hand from foam, and filled the yard with fog and ghosts.",
   "award": false,
   "show": [
    {
@@ -567,11 +594,12 @@
     "w": 540,
     "h": 720
    }
-  ]
+  ],
+  "notes": []
  },
  "2016": {
   "theme": "Midvale Coven",
-  "about": "Where it all started. Three witches gathered around a glowing cauldron in the front yard, and we were hooked.",
+  "about": "Where it all started. We began with about 30 faux pumpkins, the neighborhood kids started calling us \"the Halloween house,\" and we just kept running with it. That first year, three witches gathered around a glowing cauldron in the front yard.",
   "award": false,
   "show": [
    {
@@ -581,6 +609,7 @@
     "h": 540
    }
   ],
-  "bts": []
+  "bts": [],
+  "notes": []
  }
 }

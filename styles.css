@@ -367,3 +367,11 @@ footer a { color: var(--ash); }
   .season-nav { flex-direction: column; }
   .season-nav a { max-width: none; }
 }
+
+.about .notes { list-style: none; padding: 0; margin: 1.5rem 0 0; border-left: 3px solid var(--ember); }
+.about .notes li { padding: .25rem 0 .25rem 1rem; color: var(--ash); }
+
+.cycle { list-style: none; counter-reset: c; margin: 1.5rem 0 0; padding: 0; border-left: 2px solid var(--ember); }
+.cycle li { position: relative; padding: 0 0 1.1rem 1.4rem; max-width: 62ch; }
+.cycle li::before { content: ""; position: absolute; left: -7px; top: .45rem; width: 12px; height: 12px; border-radius: 50%; background: var(--pumpkin); }
+.cycle b { display: block; color: var(--pumpkin); }

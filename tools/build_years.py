@@ -54,6 +54,9 @@ def page(year):
         nav.append(f'<a class="older" href="../{older}/"><span>{older}</span>{esc(data[older]["theme"])}</a>')
     if newer:
         nav.append(f'<a class="newer" href="../{newer}/"><span>{newer}</span>{esc(data[newer]["theme"])}</a>')
+    notes = ""
+    if d.get("notes"):
+        notes = '<ul class="notes">' + "".join(f"<li>{esc(n)}</li>" for n in d["notes"]) + "</ul>"
     hero_cap = esc(d["show"][0]["caption"]) if d["show"] else ""
     return f'''<!doctype html>
 <html lang="en">
@@ -90,6 +93,7 @@ def page(year):
 <main>
   <section class="wrap about">
     <p>{esc(d["about"])}</p>
+    {notes}
   </section>
 {gallery(year, d["show"], "The show")}{gallery(year, d["bts"], "Behind the scenes")}
   <nav class="season-nav wrap" aria-label="Other seasons">
