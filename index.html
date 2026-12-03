@@ -4,81 +4,139 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Midvale Haunt</title>
-  <meta name="description" content="Midvale Haunt is a free, family-run yard haunt in Huntington, West Virginia. Winner of WV Best Yard Haunt at the 2026 Tri-State Haunt Awards.">
+  <meta name="description" content="Midvale Haunt is a free, family-run yard haunt in Huntington, West Virginia, with a new theme every year since 2016. WV Best Yard Haunt, 2026 Tri-State Haunt Awards.">
   <meta property="og:title" content="Midvale Haunt">
-  <meta property="og:description" content="A free, family-run yard haunt in Huntington, West Virginia. WV Best Yard Haunt, 2026.">
+  <meta property="og:description" content="A free, family-run yard haunt in Huntington, WV. A new theme every year since 2016.">
   <meta property="og:url" content="https://midvalehaunt.com/">
-  <meta name="theme-color" content="#16132e">
+  <meta name="theme-color" content="#0b0907">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700;900&family=Grenze:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@600;800;900&family=Grenze:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-<header class="hero">
-  <div class="hero-text">
-    <h1>Midvale<br>Haunt</h1>
-    <p class="tagline">A free, family-run yard haunt in Huntington, West Virginia. Built by hand every year, one sleepless October at a time.</p>
-    <p class="award">WV Best Yard Haunt &middot; 2026 Tri-State Haunt Awards</p>
-  </div>
+<!-- =====================================================================
+     QUICK EDITS
+     Facebook link ......... search for FACEBOOK_URL (2 places)
+     Donation links ........ the "support" section
+     Add a new year ........ copy one <li class="year"> in the "years" list
+     ===================================================================== -->
 
-  <figure class="ladder" aria-hidden="true">
-    <svg viewBox="0 0 200 420" preserveAspectRatio="xMidYMax meet">
-      <defs>
-        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
-          <feGaussianBlur stdDeviation="4" result="b"/>
-          <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-        </filter>
-        <linearGradient id="glass" x1="0" x2="1">
-          <stop offset="0" stop-color="#c9b8ff" stop-opacity=".05"/>
-          <stop offset=".5" stop-color="#c9b8ff" stop-opacity=".14"/>
-          <stop offset="1" stop-color="#c9b8ff" stop-opacity=".05"/>
-        </linearGradient>
-      </defs>
-      <rect x="40" y="10" width="120" height="380" rx="56" fill="url(#glass)" stroke="#c9b8ff" stroke-opacity=".25"/>
-      <!-- the two rods: close at the bottom, wide at the top -->
-      <line x1="94" y1="400" x2="58" y2="30" stroke="#b9925a" stroke-width="3" stroke-linecap="round"/>
-      <line x1="106" y1="400" x2="142" y2="30" stroke="#b9925a" stroke-width="3" stroke-linecap="round"/>
-      <polyline id="arc" points="" fill="none" stroke="#efe8ff" stroke-width="2.2" stroke-linejoin="round" filter="url(#glow)"/>
-      <rect x="62" y="392" width="76" height="22" rx="3" fill="#2a2450" stroke="#b9925a" stroke-opacity=".6"/>
-    </svg>
-  </figure>
+<header class="hero">
+  <div class="glow" aria-hidden="true"></div>
+  <p class="place">Huntington, West Virginia</p>
+  <h1>Midvale<br>Haunt</h1>
+  <p class="tagline">A free yard haunt with a brand-new nightmare every October.</p>
+  <div class="actions">
+    <a class="button" href="FACEBOOK_URL">Follow us on Facebook</a>
+    <a class="button ghost" href="#support">Support the haunt</a>
+  </div>
+  <p class="award">WV Best Yard Haunt, 2026 Tri-State Haunt Awards</p>
 </header>
 
 <main>
 
-  <section class="text-scare" aria-labelledby="scare-h">
-    <h2 id="scare-h">You pull the switch</h2>
-    <p>During the show, text <strong>SCARE</strong> to <a class="phone" href="sms:+13045015974?&body=SCARE">(304)&nbsp;501&#8209;5974</a> and something in the yard answers. Your message trips a live effect in real time, so time it well.</p>
-    <p class="fine">Message and data rates may apply. Reply STOP to opt out. <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
-  </section>
-
-  <section class="season" aria-labelledby="season-h">
-    <h2 id="season-h">The 2027 season</h2>
-    <p>Every year the yard becomes something new. We're choosing next year's theme now, and dates will be posted here once the build starts.</p>
-    <p>Admission is free, and tips are welcome. They help pay for next year's monsters.</p>
+  <section class="next wrap" aria-labelledby="next-h">
+    <h2 id="next-h">Halloween 2027</h2>
+    <p>Every year the yard is torn down and built back as something new. The 2027 theme is still under wraps. We announce it, along with show dates and hours, on Facebook first.</p>
   </section>
 
   <section class="past" aria-labelledby="past-h">
-    <h2 id="past-h">Last year: the laboratory</h2>
-    <p>In 2026 the yard was a mad scientist's lab. A motorized creature sat up on his slab when you least expected it, and a working Jacob's ladder climbed with real arcs of electricity. The judges at Spooky Tri-State named it the best yard haunt in West Virginia.</p>
+    <div class="wrap">
+      <h2 id="past-h">Every year, a different haunt</h2>
+      <p>Since 2016 the Midvale yard has been a coven, a cemetery, a swamp, a midway and an alien landing site. Here's every season so far.</p>
+    </div>
+
+    <ol class="years" reversed>
+      <li class="year award-year">
+        <span class="yr">2026</span>
+        <h3>Frankenstein</h3>
+        <p class="badge">WV Best Yard Haunt</p>
+      </li>
+      <li class="year">
+        <span class="yr">2024</span>
+        <h3>Krampus</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2023</span>
+        <h3>Latin American Legends</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2022</span>
+        <h3>Alien Invasion at Midvale</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2021</span>
+        <h3>The Midway on Midvale</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2020</span>
+        <h3>Midvale Swamp</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2019</span>
+        <h3>Midvale Farm</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2018</span>
+        <h3>Stormy Midvale Cemetery</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2017</span>
+        <h3>Midvale Cemetery</h3>
+      </li>
+      <li class="year">
+        <span class="yr">2016</span>
+        <h3>Midvale Coven</h3>
+      </li>
+    </ol>
   </section>
 
-  <section class="contact" aria-labelledby="contact-h">
-    <h2 id="contact-h">Find us</h2>
-    <p>We're in Huntington, West Virginia. The address and show hours are posted with the season dates. Questions before then? Send us a note.</p>
-    <p><a class="button" href="mailto:info@midvalehaunt.com">Email Midvale Haunt</a></p>
+  <section class="scare wrap" aria-labelledby="scare-h">
+    <h2 id="scare-h">Text SCARE</h2>
+    <p>During the show, text <strong>SCARE</strong> to <a class="phone" href="sms:+13045015974?&body=SCARE">(304)&nbsp;501&#8209;5974</a> and something in the yard answers. Your text sets off a live effect right then, so pick your moment.</p>
+    <p class="fine">Message and data rates may apply. Reply STOP to opt out. <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
+  </section>
+
+  <section class="visit wrap" aria-labelledby="visit-h">
+    <h2 id="visit-h">Visiting</h2>
+    <dl>
+      <dt>What does it cost?</dt>
+      <dd>Nothing. Admission is always free, and tips are welcome.</dd>
+      <dt>Where is it?</dt>
+      <dd>Huntington, West Virginia. The address is posted with each season's dates.</dd>
+      <dt>When is it open?</dt>
+      <dd>Evenings in October. Exact nights and hours go up on Facebook once the build is finished.</dd>
+    </dl>
+  </section>
+
+  <section id="support" class="support" aria-labelledby="support-h">
+    <div class="wrap">
+      <h2 id="support-h">Support the haunt</h2>
+      <p>Midvale Haunt is free and always will be. It's built by two people in their spare time, and every prop, fog machine and extension cord comes out of our own pockets. If you enjoyed the show, a tip helps pay for next year's build.</p>
+      <div class="actions">
+        <!-- DONATION LINKS: replace href values -->
+        <a class="button" href="DONATE_URL_1">Tip with Venmo</a>
+        <a class="button ghost" href="DONATE_URL_2">Tip with PayPal</a>
+      </div>
+      <p class="fine">Tips go directly to the haunt. Midvale Haunt is not a charity, so tips are not tax-deductible.</p>
+    </div>
+  </section>
+
+  <section class="contact wrap" aria-labelledby="contact-h">
+    <h2 id="contact-h">Get in touch</h2>
+    <p>Questions, press or want to help with a build? Email us, or message us on Facebook.</p>
+    <p><a class="textlink" href="mailto:info@midvalehaunt.com">info@midvalehaunt.com</a></p>
   </section>
 
 </main>
 
 <footer>
-  <p>Midvale Haunt is run by Joshua Daniels and Rodney Sanders.</p>
-  <p><a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
+  <p>Midvale Haunt is run by Joshua Daniels and Rodney Sanders in Huntington, WV.</p>
+  <p><a href="FACEBOOK_URL">Facebook</a> &nbsp;&nbsp; <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
 </footer>
 
-<script src="ladder.js" defer></script>
 </body>
 </html>
