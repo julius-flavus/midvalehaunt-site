@@ -45,12 +45,6 @@
     "caption": "A specimen jar on the instrument tray",
     "w": 540,
     "h": 720
-   },
-   {
-    "file": "11",
-    "caption": "The lab, as seen on the season poster",
-    "w": 573,
-    "h": 720
    }
   ],
   "bts": [
@@ -77,6 +71,12 @@
     "caption": "Accepting WV Best Yard Haunt at Pale Horse Emporium",
     "w": 720,
     "h": 608
+   },
+   {
+    "file": "11",
+    "caption": "The season title card: \"The Experiment\"",
+    "w": 720,
+    "h": 480
    }
   ],
   "notes": [
@@ -86,7 +86,7 @@
  },
  "2025": {
   "theme": "Midvale Farm",
-  "about": "\"The Reaping of Midvale Farm.\" We went back to the farm, darker this time. The crows took over, the vines swallowed the farmhouse, and the scarecrows were left to rot in the corn. Smoke curled from the chimney, and if you looked closely among the vines you might have spotted some suspiciously modern lighting cable.",
+  "about": "\"The Reaping of Midvale Farm.\" We went back to the farm, and this time the crows had taken over. Vines swallowed the old farmhouse, smoke curled from its chimney, the fields grew wild with corn and thistle, and the scarecrows were left to rot in crooked rows. No living hand tends Midvale's land anymore. It is a kingdom of crows and vines.",
   "award": false,
   "show": [
    {
@@ -268,7 +268,7 @@
    },
    {
     "file": "18",
-    "caption": "Brick detail before aging",
+    "caption": "Aging the brick where the porch light came off the cottage",
     "w": 540,
     "h": 720
    },
@@ -351,12 +351,6 @@
     "caption": "Fernando, the undead proprietor of the mercado",
     "w": 540,
     "h": 720
-   },
-   {
-    "file": "12",
-    "caption": "The yard lit up at night",
-    "w": 720,
-    "h": 540
    }
   ],
   "bts": [
@@ -574,6 +568,12 @@
     "h": 720
    },
    {
+    "file": "09",
+    "caption": "Skulls on staffs behind the picket fence",
+    "w": 720,
+    "h": 540
+   },
+   {
     "file": "03",
     "caption": "A bone totem guarding the swamp",
     "w": 540,
@@ -641,12 +641,6 @@
    }
   ],
   "bts": [
-   {
-    "file": "09",
-    "caption": "Skull staffs along the picket fence",
-    "w": 720,
-    "h": 540
-   },
    {
     "file": "15",
     "caption": "One of the six wall flats, before aging",
