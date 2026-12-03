@@ -1,0 +1,150 @@
+:root {
+  --night: #16132e;
+  --night-2: #221d45;
+  --bone: #e9e2cf;
+  --bone-dim: #b8b09c;
+  --amber: #f2a93b;
+  --arc: #c9b8ff;
+  --rust: #8e2a1e;
+
+  --display: "Grenze Gotisch", "UnifrakturMaguntia", serif;
+  --body: "Grenze", Georgia, serif;
+
+  /* type scale, ratio ~1.333 */
+  --s-0: 1.125rem;
+  --s-1: 1.5rem;
+  --s-2: 2rem;
+  --s-3: 2.67rem;
+  --s-hero: clamp(4.5rem, 16vw, 11rem);
+}
+
+* { box-sizing: border-box; }
+
+html { color-scheme: dark; }
+
+body {
+  margin: 0;
+  background: var(--night);
+  color: var(--bone);
+  font-family: var(--body);
+  font-size: var(--s-0);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+a { color: var(--amber); text-underline-offset: 3px; }
+a:hover { color: var(--bone); }
+:focus-visible { outline: 3px solid var(--arc); outline-offset: 3px; border-radius: 2px; }
+
+/* ---------- hero ---------- */
+.hero {
+  min-height: 100svh;
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  align-items: end;
+  gap: 2rem;
+  padding: 4rem clamp(16px, 6vw, 6rem) 0;
+  background:
+    radial-gradient(ellipse 60% 70% at 78% 85%, rgba(201, 184, 255, .16), transparent 70%),
+    var(--night);
+  overflow: hidden;
+}
+
+.hero-text { padding-bottom: 5rem; align-self: center; }
+
+h1 {
+  font-family: var(--display);
+  font-weight: 900;
+  font-size: var(--s-hero);
+  line-height: .82;
+  letter-spacing: -.01em;
+  margin: 0 0 2rem;
+  color: var(--bone);
+  text-shadow: 0 0 40px rgba(201, 184, 255, .25);
+}
+
+.tagline {
+  font-size: var(--s-1);
+  line-height: 1.4;
+  max-width: 26ch;
+  margin: 0 0 1.5rem;
+  color: var(--bone);
+}
+
+.award {
+  margin: 0;
+  color: var(--amber);
+  font-style: italic;
+}
+
+.ladder { margin: 0; height: min(80svh, 640px); align-self: end; }
+.ladder svg { width: 100%; height: 100%; display: block; }
+
+/* ---------- body sections ---------- */
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+  padding: 5rem clamp(16px, 5vw, 2rem) 3rem;
+}
+
+section + section { margin-top: 4.5rem; }
+
+h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: var(--s-3);
+  line-height: 1.05;
+  margin: 0 0 1rem;
+  color: var(--bone);
+}
+
+p { margin: 0 0 1rem; max-width: 62ch; }
+
+/* the interactive bit gets the only boxed treatment on the page */
+.text-scare {
+  border: 1px solid rgba(242, 169, 59, .45);
+  border-left: 6px solid var(--amber);
+  padding: 2rem 2rem 1.25rem;
+  background: var(--night-2);
+}
+
+.phone {
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.fine { font-size: .9rem; color: var(--bone-dim); }
+.fine a { color: var(--bone-dim); }
+
+.button {
+  display: inline-block;
+  padding: .7rem 1.4rem;
+  background: var(--amber);
+  color: var(--night);
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 3px;
+}
+.button:hover { background: var(--bone); color: var(--night); }
+
+footer {
+  border-top: 1px solid rgba(233, 226, 207, .15);
+  padding: 2rem clamp(16px, 5vw, 2rem) 3rem;
+  text-align: center;
+  font-size: .95rem;
+  color: var(--bone-dim);
+}
+footer p { margin: 0 auto .4rem; }
+footer a { color: var(--bone-dim); }
+
+/* ---------- small screens ---------- */
+@media (max-width: 720px) {
+  .hero {
+    grid-template-columns: 1fr;
+    padding-top: 3rem;
+    min-height: auto;
+  }
+  .hero-text { padding-bottom: 0; }
+  .ladder { height: 360px; justify-self: center; width: 60%; }
+  .text-scare { padding: 1.5rem 1.25rem 1rem; }
+}

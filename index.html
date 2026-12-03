@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Midvale Haunt</title>
+  <meta name="description" content="Midvale Haunt is a free, family-run yard haunt in West Virginia. Winner of WV Best Yard Haunt at the 2026 Tri-State Haunt Awards.">
+  <meta property="og:title" content="Midvale Haunt">
+  <meta property="og:description" content="A free, family-run yard haunt in West Virginia. WV Best Yard Haunt, 2026.">
+  <meta property="og:url" content="https://midvalehaunt.com/">
+  <meta name="theme-color" content="#16132e">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Grenze+Gotisch:wght@500;700;900&family=Grenze:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<header class="hero">
+  <div class="hero-text">
+    <h1>Midvale<br>Haunt</h1>
+    <p class="tagline">A free, family-run yard haunt in West Virginia. Built by hand every year, one sleepless October at a time.</p>
+    <p class="award">WV Best Yard Haunt &middot; 2026 Tri-State Haunt Awards</p>
+  </div>
+
+  <figure class="ladder" aria-hidden="true">
+    <svg viewBox="0 0 200 420" preserveAspectRatio="xMidYMax meet">
+      <defs>
+        <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+          <feGaussianBlur stdDeviation="4" result="b"/>
+          <feMerge><feMergeNode in="b"/><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+        </filter>
+        <linearGradient id="glass" x1="0" x2="1">
+          <stop offset="0" stop-color="#c9b8ff" stop-opacity=".05"/>
+          <stop offset=".5" stop-color="#c9b8ff" stop-opacity=".14"/>
+          <stop offset="1" stop-color="#c9b8ff" stop-opacity=".05"/>
+        </linearGradient>
+      </defs>
+      <rect x="40" y="10" width="120" height="380" rx="56" fill="url(#glass)" stroke="#c9b8ff" stroke-opacity=".25"/>
+      <!-- the two rods: close at the bottom, wide at the top -->
+      <line x1="94" y1="400" x2="58" y2="30" stroke="#b9925a" stroke-width="3" stroke-linecap="round"/>
+      <line x1="106" y1="400" x2="142" y2="30" stroke="#b9925a" stroke-width="3" stroke-linecap="round"/>
+      <polyline id="arc" points="" fill="none" stroke="#efe8ff" stroke-width="2.2" stroke-linejoin="round" filter="url(#glow)"/>
+      <rect x="62" y="392" width="76" height="22" rx="3" fill="#2a2450" stroke="#b9925a" stroke-opacity=".6"/>
+    </svg>
+  </figure>
+</header>
+
+<main>
+
+  <section class="text-scare" aria-labelledby="scare-h">
+    <h2 id="scare-h">You pull the switch</h2>
+    <p>During the show, text <strong>SCARE</strong> to <a class="phone" href="sms:+13045015974?&body=SCARE">(304)&nbsp;501&#8209;5974</a> and something in the yard answers. Your message trips a live effect in real time, so time it well.</p>
+    <p class="fine">Message and data rates may apply. Reply STOP to opt out. <a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
+  </section>
+
+  <section class="season" aria-labelledby="season-h">
+    <h2 id="season-h">The 2027 season</h2>
+    <p>Every year the yard becomes something new. We're choosing next year's theme now, and dates will be posted here once the build starts.</p>
+    <p>Admission is free. Tips help pay for next year's monsters.</p>
+  </section>
+
+  <section class="past" aria-labelledby="past-h">
+    <h2 id="past-h">Last year: the laboratory</h2>
+    <p>In 2026 the yard was a mad scientist's lab. A motorized creature sat up on his slab when you least expected it, and a working Jacob's ladder climbed with real arcs of electricity. The judges at Spooky Tri-State named it the best yard haunt in West Virginia.</p>
+  </section>
+
+  <section class="contact" aria-labelledby="contact-h">
+    <h2 id="contact-h">Find us</h2>
+    <p>Location and hours are announced with the season dates. Questions before then? Send us a note.</p>
+    <p><a class="button" href="mailto:hello@midvalehaunt.com">Email Midvale Haunt</a></p>
+  </section>
+
+</main>
+
+<footer>
+  <p>Midvale Haunt is run by Joshua Daniels and Rodney Sanders.</p>
+  <p><a href="https://legal.midvalehaunt.com/">Text program terms and privacy</a></p>
+</footer>
+
+<script src="ladder.js" defer></script>
+</body>
+</html>
