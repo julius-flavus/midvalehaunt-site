@@ -407,3 +407,20 @@ footer a { color: var(--ash); }
 .listen h2 { margin-top: 0; }
 .listen p { color: var(--ash); }
 .listen audio { width: 100%; margin-top: .5rem; color-scheme: dark; }
+
+/* About the haunters */
+.creators-intro { display: grid; gap: 2rem; align-items: center; padding-top: 2.5rem; padding-bottom: 1rem; }
+.creators-intro h1 { font-family: var(--display); color: var(--pumpkin); font-size: clamp(2.4rem, 7vw, 3.6rem); line-height: 1; margin: 0 0 1rem; }
+.creators-intro p { font-size: var(--s-1); line-height: 1.55; max-width: 38rem; }
+.creators-photo { margin: 0; }
+.creators-photo img { width: 100%; height: auto; display: block; border: 1px solid var(--ember); }
+.creators-photo figcaption { color: var(--ash); font-style: italic; font-size: .95rem; margin-top: .5rem; }
+.bios { display: grid; gap: 1.5rem; padding-top: 1.5rem; padding-bottom: 2rem; }
+.bio { background: var(--soot); border-top: 3px solid var(--pumpkin); padding: 1.25rem 1.5rem 1.5rem; }
+.bio h2 { font-family: var(--display); font-size: 2rem; margin: 0; color: var(--bone); }
+.bio-role { color: var(--pumpkin); font-style: italic; margin: .2rem 0 .9rem; }
+.bio p:last-child { line-height: 1.55; margin: 0; }
+@media (min-width: 760px) {
+  .creators-intro { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .bios { grid-template-columns: 1fr 1fr; }
+}
